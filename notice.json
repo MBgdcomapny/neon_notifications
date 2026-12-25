@@ -24,4 +24,31 @@
       "ja": "デモをプレイしていただきありがとうございます。ご感想は「お問い合わせ」からお聞かせください。"
     }
   }
+  {
+  "id": 2,
+  "existing_players_only": true,
+  "date": "2026-12-25",
+  "title": {
+    "it": "Versione completa",
+    "en": "Full version",
+    "es": "Versión completa",
+    "pt": "Versão completa",
+    "de": "Vollversion",
+    "fr": "Version complète",
+    "ru": "Полная версия",
+    "zh": "完整版",
+    "ja": "完全版"
+  },
+  "text": {
+    "it": "Il 25 dicembre 2026 scarica la versione completa del gioco.",
+    "en": "On December 25, 2026, download the full version of the game.",
+    "es": "El 25 de diciembre de 2026 descarga la versión completa del juego.",
+    "pt": "No dia 25 de dezembro de 2026, baixe a versão completa do jogo.",
+    "de": "Am 25. Dezember 2026 kannst du die Vollversion des Spiels herunterladen.",
+    "fr": "Le 25 décembre 2026, téléchargez la version complète du jeu.",
+    "ru": "25 декабря 2026 года скачайте полную версию игры.",
+    "zh": "2026年12月25日，请下载游戏的完整版。",
+    "ja": "2026年12月25日に、ゲームの完全版をダウンロードしてください。"
+  }
+}
 ]
