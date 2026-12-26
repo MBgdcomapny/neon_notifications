@@ -50,5 +50,32 @@
     "zh": "2026年12月25日，请下载游戏的完整版。",
     "ja": "2026年12月25日に、ゲームの完全版をダウンロードしてください。"
   }
+},
+  {
+  "id": "2026-12-aggiornamento-effettuato",
+  "existing_players_only": true,
+  "date": "2026-12-27",
+    "title": {
+    "it": "Aggiornamento effettuato",
+    "en": "Update released",
+    "es": "Actualización disponible",
+    "pt": "Atualização concluída",
+    "de": "Update verfügbar",
+    "fr": "Mise à jour disponible",
+    "ru": "Обновление выпущено",
+    "zh": "更新已发布",
+    "ja": "アップデート完了"
+  },
+  "text": {
+    "it": "L'aggiornamento è stato effettuato, se non vedi la versione completa con tutte le modalità giocabili, prova ad installare la nuova versione su itch.io. Il link è disponibile nella sezione crediti.",
+    "en": "The update is live. If you don't see the full version with all the playable modes, try installing the new version from itch.io. The link is in the credits section.",
+    "es": "La actualización ya está disponible. Si no ves la versión completa con todos los modos jugables, prueba a instalar la nueva versión desde itch.io. El enlace está en la sección de créditos.",
+    "pt": "A atualização foi concluída. Se não vires a versão completa com todos os modos jogáveis, tenta instalar a nova versão no itch.io. O link está na secção de créditos.",
+    "de": "Das Update ist da. Wenn du nicht die Vollversion mit allen spielbaren Modi siehst, installiere bitte die neue Version von itch.io. Den Link findest du im Bereich Credits.",
+    "fr": "La mise à jour est disponible. Si tu ne vois pas la version complète avec tous les modes jouables, essaie d'installer la nouvelle version sur itch.io. Le lien se trouve dans la section crédits.",
+    "ru": "Обновление выпущено. Если вы не видите полную версию со всеми игровыми режимами, попробуйте установить новую версию с itch.io. Ссылка находится в разделе «Авторы».",
+    "zh": "更新已发布。如果你没有看到包含所有可玩模式的完整版，请尝试从 itch.io 安装新版本。链接在“制作人员”页面中。",
+    "ja": "アップデートが完了しました。すべてのモードが遊べる完全版が表示されない場合は、itch.io から新しいバージョンをインストールしてみてください。リンクはクレジット画面にあります。"
+  }
 }
 ]
